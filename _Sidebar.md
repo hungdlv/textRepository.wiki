@@ -1,5 +1,5 @@
 <ul>
-  <li><a href="#">google.com</a>
+  <li><a href="page1">google.com</a>
     <ul>
       <li>Sub-page</li>
       <li>Sub-page two</li>
