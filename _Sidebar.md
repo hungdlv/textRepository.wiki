@@ -1,8 +1,8 @@
 <ul>
-  <li><a href="page1#page1.1">google.com</a>
+  <li><a href="Associative-Arrays">Associative Arrays</a>
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li><a href="Associative-Arrays#syntax">Syntax</a></li>
+      <li><a href="Associative-Arrays#sample">Sample</a></li>
     </ul>
   </li>
 </ul>
